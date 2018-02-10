@@ -2,7 +2,7 @@
 # 2. Overview
 # 3. Data Structures & Types
 # 4. Annotators
-&nbsp;&nbsp;DocumentAnnotator
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;DocumentAnnotator  
 # 5. Examples
-&nbsp;&nbsp;5.1 Example 1
-&nbsp;&nbsp;5.2 Example 2
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.1 Example 1  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.2 Example 2  
