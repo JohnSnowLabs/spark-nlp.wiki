@@ -2,7 +2,8 @@
 # 2. Overview
 # 3. Data Structures & Types
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Transformers](https://github.com/easimadi/spark-nlp/wiki/Another-Page)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Estimators  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Estimators
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Pipelines  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Annotator types
 # 4. Annotators
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;DocumentAnnotator  
