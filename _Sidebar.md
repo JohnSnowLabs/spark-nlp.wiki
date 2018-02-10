@@ -1,4 +1,4 @@
-# 1. [Home](https://github.com/easimadi/spark-nlp.wiki.git)
+# 1. [Home](https://github.com/easimadi/spark-nlp/wiki)
 # 2. Overview
 # 3. Data Structures & Types
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Transformers](https://github.com/easimadi/spark-nlp/wiki/Another-Page)  
