@@ -33,8 +33,7 @@ As you may already have noticed, Spark already comes with some text processing c
 |Finisher ||
 
 # Data Model
-Spark-NLP's transformations result in annotations.  
-There X main types of annotations namely.....   
+Spark-NLP's transformations result in annotations.There X main types of annotations are `document`, `sentence`, `token` .....   
 These annotations can be found in the output column of the result dataframe and possess the general schema below.  
 
 ![Annotator Schema](https://github.com/easimadi/spark-nlp/blob/master/docs/assets/images/Screenshot%20from%202018-02-12%2020-25-52.png)
