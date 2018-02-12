@@ -4,22 +4,6 @@ Apache Spark's machine learning library (MLlib) comes with an **RDD-Based API** 
 
 `transformer` and `estimator` are spark's highlevel datatypes - essentially functions that take in a dataframe and output a new dataframe usually by appending new column(s). Typically feature `transformer` are those functions that do not require an initial pass (training) over the data before outputting the resulting dataframe e.g. tokenizer.
 
-### Transformer example
-```scala
-//transformer directly computes result dataframe using .transform(). 
-//It does NOT need an initial pass over the data [.fit()].
-import org.apache.spark.ml.feature.Tokenizer
-
-val df = spark.createDataFrame(Seq((1,"this is tokenizer test"), 
-                                   (2,"this is a second document to be tokenized"))).toDF("id","text")
-
-val tokenizer = new Tokenizer()
-                    .setInputCol("text")
-                    .setOutputCol("tokens")
-
-val transformedDFTokens = tokenizer.transform(df)
-```
-
 Some transformations require and initial pass (training) over the data before computing the new dataframe. `estimator` enable spark to support this using `.fit()` method which results in a `model` which is a `transformer`. This transformer can then be used to generate the new dataframe just like the standard transformer. e.g. CountVectorizer  
 
 
