@@ -6,7 +6,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Pipelines](https://github.com/easimadi/spark-nlp/wiki/Pipelines)     
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Annotator types     
 # 4. Annotators
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Document Assembler  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Document Assembler](https://github.com/easimadi/spark-nlp/wiki/Document-Assembler)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tokenizer  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Normalizer  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Stemmer  
