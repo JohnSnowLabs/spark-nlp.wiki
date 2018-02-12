@@ -40,14 +40,27 @@ As you may already have noticed, Spark already comes with some text processing c
 
 |Spark-NLP |Spark ML |
 |----------|---------|
-|Document Assembler| |
+|Document Assembler|Tokenizer|
+|Tokenizer|stopword remover|
+|Normalizer|TF_IDF|
+|Stemmer|Hashing TF|
+|Lemmatizer|Count Vectorizer|
+|Regex Matcher|Topic Modelling|
+|Entity Extractor|Distance Calculations|
+|Date Matcher|n-grams|
+|Sentence Detector||
+|Part of Speech Tagger||
+|Vivekn Sentiment Detector||
+|Rule based Sentiment Detector||
+|Named Entity Recognition CRF||
+|Spell Checker||
+|Assertion Status||
+|Finisher ||
 
-Data Model??
+## Data Model
+Spark-NLP's transformations result in annotations.
+There X main types of annotations namely.....
+These annotations can be found in the output column of the result dataframe and possess the general schema below.
 
-
-
-- Spark ML intro
-
-- Compare nlp vs sparkml-text
 
 This page provides an over of the library and how it complements sparks text processing capabilities.
