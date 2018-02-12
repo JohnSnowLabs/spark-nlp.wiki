@@ -1,9 +1,9 @@
 # 1. [Home](https://github.com/easimadi/spark-nlp/wiki)
 # 2. [Overview](https://github.com/easimadi/spark-nlp/wiki/Overview)
 # 3. Data Structures & Types
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Transformers](https://github.com/easimadi/spark-nlp/wiki/Another-Page)   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Estimators     
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Pipelines      
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Transformers](https://github.com/easimadi/spark-nlp/wiki/Transformers)   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Estimators](https://github.com/easimadi/spark-nlp/wiki/Estimators)     
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Pipelines](https://github.com/easimadi/spark-nlp/wiki/Pipelines)     
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Annotator types     
 # 4. Annotators
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Document Assembler  
