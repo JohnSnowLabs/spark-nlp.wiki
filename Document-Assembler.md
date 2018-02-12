@@ -1,6 +1,6 @@
 The Document Assembler can be considered the entry point of annotations. It takes a textual column and transforms it into a document type annotation which can be consumed by other annotators downstream.
 
-### Annotator: DocumentAssembler
+
 <table> 
  <tr>
         <th colspan="2" align="left"> Parameter Setters</th>
@@ -11,7 +11,7 @@ The Document Assembler can be considered the entry point of annotations. It take
  </tr>
  <tr>
         <td> setOutputCol </td> 
-        <td> output column to hold the output annotation </td>
+        <td> <b>Document Annotation type</b> output column to hold the output annotation </td>
  </tr>
  <tr>
         <td> setIdCol </td> 
@@ -21,14 +21,6 @@ The Document Assembler can be considered the entry point of annotations. It take
         <td> setMetadataCol </td> 
         <td> Optional <b>Map type</b> column containing metadata </td>
  </tr>
-
- <tr>
-        <th colspan="2" align="left">Output Annotation type</th>
- </tr>
-<tr>
-        <td colspan="2" align="left"> Document </td>
- </tr>
-
 
 </table>
 
