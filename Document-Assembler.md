@@ -1,5 +1,8 @@
-The Document Assembler can be considered the entry point of annotations. It takes a textual column and transforms it into a document type annotation which can be consumed by other annotators downstream.
+The Document Assembler can be considered the entry point of annotations. It takes a textual column and transforms it into a `document `type annotation which can be consumed by other annotators downstream.
 
+
+  
+  
 
 <table> 
  <tr>
@@ -22,7 +25,10 @@ The Document Assembler can be considered the entry point of annotations. It take
         <td> Optional <b>Map type</b> column containing metadata </td>
  </tr>
 
-</table>
+</table>   
+   
+   
+
 
 ### DocumentAssembler Scala Example
 ```scala
