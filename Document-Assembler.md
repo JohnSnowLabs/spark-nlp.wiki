@@ -2,8 +2,16 @@ The Document Assembler can be considered the entry point of annotations. It take
 <br/>
 <br/>
 <table> 
+<tr>
+        <td> <b>Requires</b> </td> 
+        <td> String type </td>
+</tr>
+<tr>
+        <td> <b>Outputs</b> </td> 
+        <td> Document type annotation </td>
+</tr>
  <tr>
-        <th colspan="2" align="left"> Parameter Setters</th>
+        <th colspan="2" align="center"> Parameter Setters</th>
  </tr>
  <tr>
         <td> setInputCol </td> 
