@@ -23,8 +23,9 @@ The Document Assembler can be considered the entry point of annotations. It take
  </tr>
 
 </table>   
-   
-   
+
+<br/>
+<br/>
 
 
 ### DocumentAssembler Scala Example
@@ -44,7 +45,7 @@ val documentAssembler = new DocumentAssembler()
 
 val doc = documentAssembler.transform(df)
 ```
-Input Dataframe  
+###Input Dataframe  
 # ![](https://github.com/easimadi/spark-nlp/blob/master/docs/assets/images/Screenshot%20from%202018-02-12%2022-37-48.png) 
-Output Dataframe  
+###Output Dataframe  
 ![Output Dataframe](https://github.com/easimadi/spark-nlp/blob/master/docs/assets/images/Screenshot%20from%202018-02-12%2022-44-18.png)
