@@ -45,9 +45,13 @@ val documentAssembler = new DocumentAssembler()
 
 val doc = documentAssembler.transform(df)
 ```
+
 <br/>
+
 ### Input Dataframe  
 # ![](https://github.com/easimadi/spark-nlp/blob/master/docs/assets/images/Screenshot%20from%202018-02-12%2022-37-48.png) 
+
 <br/>
+
 ### Output Dataframe  
 ![Output Dataframe](https://github.com/easimadi/spark-nlp/blob/master/docs/assets/images/Screenshot%20from%202018-02-12%2022-44-18.png)
