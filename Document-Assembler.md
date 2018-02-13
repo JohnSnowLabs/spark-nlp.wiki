@@ -15,7 +15,7 @@ The Document Assembler can be considered the entry point of annotations. It take
  </tr>
  <tr>
         <td> setIdCol </td> 
-        <td> Optional <b>String type</b> column of id information which becomes part of the metadata </td>
+        <td> Optional <b>String type</b> column of id information which becomes part of the metadata in the resulting dataframe </td>
  </tr>
  <tr>
         <td> setMetadataCol </td> 
