@@ -23,10 +23,7 @@ The Document Assembler can be considered the entry point of annotations. It take
  </tr>
 
 </table>   
-
 <br/>
-<br/>
-
 
 ### DocumentAssembler Scala Example
 ```scala
