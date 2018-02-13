@@ -1,8 +1,6 @@
-The Document Assembler can be considered the entry point of annotations. It takes a textual column and transforms it into a `document `type annotation which can be consumed by other annotators downstream.
-
-
-  
-  
+The Document Assembler can be considered the entry point of annotations. It takes a textual column and transforms it into a `document` type annotation which can be consumed by other annotators downstream.
+\n
+\n
 
 <table> 
  <tr>
