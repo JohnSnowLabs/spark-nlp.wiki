@@ -1,7 +1,9 @@
+**ongoing**
+
 The tokenizer splits sentences or documents into its individual tokens. The spark-nlp Tokenizer includes additional capability to exclude phrases or chunks that should not be tokenized among other features discussed below.
 
 
-*tbd*
+
 
 <table> 
 <tr>
