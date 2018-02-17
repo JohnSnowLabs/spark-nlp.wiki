@@ -1,6 +1,8 @@
 The tokenizer splits sentences or documents into its individual tokens. The spark-nlp Tokenizer includes additional capability to exclude phrases or chunks that should not be tokenized among other features discussed below.
 
-<br/>
+
+*tbd*
+
 <table> 
 <tr>
         <td> <b>Requires</b> </td> 
@@ -22,13 +24,42 @@ The tokenizer splits sentences or documents into its individual tokens. The spar
         <td> <b>Token Annotation type</b> output column to hold the output annotation </td>
  </tr>
  <tr>
-        <td> setIdCol </td> 
-        <td> Optional <b>String type</b> column of id information which becomes part of the metadata in the resulting dataframe </td>
+        <td> setTargetPattern </td> 
+        <td> <b>Regex pattern</b> that defines the patterns to grab from text as tokens. Defaults \\S+ - meaning anything not NOT Space. _this is counter intuitive to Spark's regexTokenizer where you essentially specify the token splitter pattern and not the token pattern_</td>
  </tr>
  <tr>
-        <td> setMetadataCol </td> 
-        <td> Optional <b>Map type</b> column containing metadata </td>
+        <td> setCompositeTokens </td> 
+        <td> <b>array of strings</b> that shouldn't be split during tokenization. _conflicts with \\w+ targetPattern_ <br/>
+         setCompositeTokens(Array("New York City", "Manchester United"))
+        </td>
+ </tr>
+<tr>
+        <td> setInfixPatterns </td> 
+        <td> <b>array of regex patterns</b> that match tokens within a single target. groups identify different sub-tokens. <br/> e.g "(\\p{L}+)(n't\\b)", // Weren't -> http://rubular.com/r/coeYJFt8eM <br/>
+        see example below for defaults
+        </td>
+ </tr>
+ <tr>
+        <td> setPrefixPattern </td> 
+        <td> <b>regex pattern</b> to match tokens that startwith a pattern. It must begin with \\A the signify the start of the match and must contain groups (). Results in multiple tokens from groups matched <br/> Defaults to \\A([^\\s\\p{L}$\\.]*)") matches non-letters at the beginning of the token like '"', '('
+        </td>
+ </tr>
+
+ <tr>
+        <td> setSuffixPattern </td> 
+        <td> <b> regex pattern</b> to match tokens that endwith a pattern. It must end with \\z to signify the end of the match and must contain groups (). Results in multiple tokens based on matched groups. <br/> Defaults to ([^\\s\\p{L}]?)([^\\s\\p{L}]*)\\z") matches non letters at the end of the token.
+        </td>
  </tr>
 
 </table>   
+
 <br/>
+
+
+
+Questions:
+What are we trying to achieve with additional Patterns,
+- infixPattern: specify additional words that shouldn't be tokenized e.g. "weren't" ??. 
+ correction: match patterns within a single target token.
+- prefixPattern: specify tokens based on what they startWith.
+- suffixPattern: specify tokens based on what they endWith.
