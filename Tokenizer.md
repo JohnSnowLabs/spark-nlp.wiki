@@ -57,7 +57,12 @@ The tokenizer splits sentences or documents into its individual tokens. The spar
 
 <br/>
 
-
+# Examples
+## 1. Basic Tokenizer
+## 2. Composite Tokens
+## 3. Infix Patterns
+## 4. Prefix Patterns
+## 5. Suffix Patterns
 
 Questions:
 What are we trying to achieve with additional Patterns,
