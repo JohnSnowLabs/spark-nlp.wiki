@@ -41,6 +41,11 @@ The tokenizer splits sentences or documents into its individual tokens. The spar
         see example below for defaults
         </td>
  </tr>
+<tr>
+        <td> addInfixPattern </td> 
+        <td> add <b>regex pattern</b>  to infix patterns that should match tokens within a single target. groups identify different sub-tokens. 
+        </td>
+ </tr>
  <tr>
         <td> setPrefixPattern </td> 
         <td> <b>regex pattern</b> to match tokens that startwith a pattern. It must begin with \\A the signify the start of the match and must contain groups (). Results in multiple tokens from groups matched <br/> Defaults to \\A([^\\s\\p{L}$\\.]*)") matches non-letters at the beginning of the token like '"', '('
