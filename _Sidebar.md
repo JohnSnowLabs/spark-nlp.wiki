@@ -3,27 +3,27 @@
 - Slack
 ### [Overview](https://github.com/easimadi/spark-nlp/wiki/Overview)
 ### Data Structures & Types
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - [Transformers](https://github.com/easimadi/spark-nlp/wiki/Transformers)   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - [Estimators](https://github.com/easimadi/spark-nlp/wiki/Estimators)     
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - [Pipelines](https://github.com/easimadi/spark-nlp/wiki/Pipelines)     
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Annotator types     
+- [Transformers](https://github.com/easimadi/spark-nlp/wiki/Transformers)   
+- [Estimators](https://github.com/easimadi/spark-nlp/wiki/Estimators)     
+- [Pipelines](https://github.com/easimadi/spark-nlp/wiki/Pipelines)     
+- Annotator types     
 ### Annotators
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - [Document Assembler](https://github.com/easimadi/spark-nlp/wiki/Document-Assembler)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Tokenizer  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Normalizer  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Stemmer  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Lemmatizer  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Regex Matcher  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Entity Extractor  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Date Matcher  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Sentence Detector  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Part of Speech Tagger  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Vivekn Sentiment Detector  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Rule based Sentiment Detector  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Named Entity Recognition CRF  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Spell Checker  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Assertion Status  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Finisher     
+- [Document Assembler](https://github.com/easimadi/spark-nlp/wiki/Document-Assembler)  
+- Tokenizer  
+- Normalizer  
+- Stemmer  
+- Lemmatizer  
+- Regex Matcher  
+- Entity Extractor  
+- Date Matcher  
+- Sentence Detector  
+- Part of Speech Tagger  
+- Vivekn Sentiment Detector  
+- Rule based Sentiment Detector  
+- Named Entity Recognition CRF  
+- Spell Checker  
+- Assertion Status  
+- Finisher     
 # Examples
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Example 1    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Example 2    
+- Example 1    
+- Example 2    
