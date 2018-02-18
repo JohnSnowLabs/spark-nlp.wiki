@@ -9,7 +9,7 @@
 - Annotator types     
 ### Annotators
 - [Document Assembler](https://github.com/easimadi/spark-nlp/wiki/Document-Assembler)  
-- Tokenizer  
+- [Tokenizer](https://github.com/easimadi/spark-nlp/wiki/Tokenizer)  
 - Normalizer  
 - Stemmer  
 - Lemmatizer  
