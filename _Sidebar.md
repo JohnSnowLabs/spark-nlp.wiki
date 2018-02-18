@@ -1,6 +1,6 @@
 ### [Home](https://github.com/easimadi/spark-nlp/wiki)
 ### Help
-- Slack
+- [Slack](https://join.slack.com/t/spark-nlp/shared_invite/enQtMzE3ODc5NDIxMzAzLTdkZWU1ODU5YTc5MDIyZWRhZjA3NmVkZDg2OGRjN2Y5OWYwZGVlZjhiYzBmYWEyNTAzZmJkMTgzZTk1M2IyZjI)
 ### [Overview](https://github.com/easimadi/spark-nlp/wiki/Overview)
 ### Data Structures & Types
 - [Transformers](https://github.com/easimadi/spark-nlp/wiki/Transformers)   
