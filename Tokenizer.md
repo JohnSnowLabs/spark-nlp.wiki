@@ -75,3 +75,4 @@ What are we trying to achieve with additional Patterns,
  correction: match patterns within a single target token.
 - prefixPattern: specify tokens based on what they startWith.
 - suffixPattern: specify tokens based on what they endWith.
+- addInfixPattern & setInfixPatterns
