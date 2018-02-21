@@ -104,7 +104,7 @@ tokens.show()
 //expected output: "New York City"
 ```
 
-## 5. Suffix Patterns 
+## 3. Suffix Patterns 
 Create sub-tokens from a target tokens by matching the end of token.
 ```scala
 // chain with tokenizer in 1) above
