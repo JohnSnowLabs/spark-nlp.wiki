@@ -63,11 +63,64 @@ The tokenizer splits sentences or documents into its individual tokens. The spar
 <br/>
 
 # Examples
+A `document` type is a prerequisite for the tokenizer.
+```scala
+import com.johnsnowlabs.nlp._
+import com.johnsnowlabs.nlp.annotators._
+import org.apache.spark.ml.Pipeline
+
+val df = spark.createDataFrame(Seq((1,"New York City"))).toDF("id","text")
+
+val documentAssembler = new DocumentAssembler()
+                            .setInputCol("text")
+                            .setOutputCol("document")
+                            .setIdCol("id")
+
+val doc = documentAssembler.transform(df)
+```
 ## 1. Basic Tokenizer
+```scala
+val tokenizer = new Tokenizer()
+                    .setInputCols("document")
+                    .setOutputCol("tokens")
+
+val tokens = tokenizer.transform(doc)
+
+tokens.show()
+
+//expected output: "New","York", "City"
+```
+
+
 ## 2. Composite Tokens
-## 3. Infix Patterns
+```scala
+// chain with tokenizer  in 1) above
+tokenizer.setCompositeTokens(Array("New York City"))
+
+val tokens = tokenizer.transform(doc)
+
+tokens.show()
+
+//expected output: "New York City"
+```
+
+## 5. Suffix Patterns 
+Create sub-tokens from a target tokens by matching the end of token.
+```scala
+// chain with tokenizer in 1) above
+
+tokenizer.setSuffixPattern("(y)\\z")
+
+val tokens = tokenizer.transform(doc)
+
+tokens.show()
+
+//expected output: "New", "York", "Cit", "y"
+
+```
+<!-- ## 3. Infix Patterns
 ## 4. Prefix Patterns
-## 5. Suffix Patterns
+-->
 
 Questions:
 What are we trying to achieve with additional Patterns,
