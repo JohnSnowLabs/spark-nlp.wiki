@@ -18,11 +18,11 @@ The tokenizer splits sentences or documents into its individual tokens. The spar
         <th colspan="2" align="center"> Parameter Setters</th>
  </tr>
  <tr>
-        <td> setInputCol </td> 
+        <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#1-basic-tokenizer">setInputCol </td> 
         <td> <b>Document type</b> input column to be annotated </td>
  </tr>
  <tr>
-        <td> setOutputCol </td> 
+        <td> <a href="https://github.com/easimadi/spark-nlp/wiki/Tokenizer#1-basic-tokenizer">setOutputCol</a> </td> 
         <td> <b>Token Annotation type</b> output column to hold the output annotation </td>
  </tr>
  <tr>
@@ -30,7 +30,7 @@ The tokenizer splits sentences or documents into its individual tokens. The spar
         <td> <b>Regex pattern</b> that defines the patterns to grab from text as tokens. Defaults \\S+ - meaning anything not NOT Space. _this is counter intuitive to Spark's regexTokenizer where you essentially specify the token splitter pattern and not the token pattern_</td>
  </tr>
  <tr>
-        <td> setCompositeTokens </td> 
+        <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#2-Composite-Tokens">setCompositeTokens</a> </td> 
         <td> <b>array of strings</b> that shouldn't be split during tokenization. _conflicts with \\w+ targetPattern_ <br/>
          setCompositeTokens(Array("New York City", "Manchester United"))
         </td>
@@ -53,7 +53,7 @@ The tokenizer splits sentences or documents into its individual tokens. The spar
  </tr>
 
  <tr>
-        <td> setSuffixPattern </td> 
+        <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#3-Infix-Patterns"> setSuffixPattern </a> </td> 
         <td> <b> regex pattern</b> to match tokens that endwith a pattern. It must end with \\z to signify the end of the match and must contain groups (). Results in multiple tokens based on matched groups. <br/> Defaults to ([^\\s\\p{L}]?)([^\\s\\p{L}]*)\\z") matches non letters at the end of the token.
         </td>
  </tr>
