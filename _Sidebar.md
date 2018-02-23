@@ -10,7 +10,7 @@
 ### Annotators
 - [Document Assembler](https://github.com/easimadi/spark-nlp/wiki/Document-Assembler)  
 - [Tokenizer](https://github.com/easimadi/spark-nlp/wiki/Tokenizer)  
-- Normalizer  
+- [Normalizer](https://github.com/easimadi/spark-nlp/wiki/Normalizer)  
 - Stemmer  
 - Lemmatizer  
 - Regex Matcher  
