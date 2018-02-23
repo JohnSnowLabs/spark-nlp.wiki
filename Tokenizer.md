@@ -59,7 +59,7 @@ The tokenizer splits sentences or documents into its individual tokens. The spar
  </tr>
 
  <tr>
-        <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#5-Infix-Patterns"> getInfixPatterns</a> </td> 
+        <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#5-infix-patterns"> getInfixPatterns</a> </td> 
         <td> Get the Array of Infix patterns.
         </td>
  </tr>
