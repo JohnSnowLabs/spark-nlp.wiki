@@ -26,11 +26,11 @@ The tokenizer splits sentences or documents into its individual tokens. The spar
         <td> <b>Token Annotation type</b> output column to hold the output annotation </td>
  </tr>
  <tr>
-        <td> setTargetPattern </td> 
+        <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#1-basic-tokenizer">setTargetPattern</a> </td> 
         <td> <b>Regex pattern</b> that defines the patterns to grab from text as tokens. Defaults \\S+ - meaning anything not NOT Space. _this is counter intuitive to Spark's regexTokenizer where you essentially specify the token splitter pattern and not the token pattern_</td>
  </tr>
  <tr>
-        <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#2-Composite-Tokens">setCompositeTokens</a> </td> 
+        <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#2-composite-tokens">setCompositeTokens</a> </td> 
         <td> <b>array of strings</b> that shouldn't be split during tokenization. _conflicts with \\w+ targetPattern_ <br/>
          setCompositeTokens(Array("New York City", "Manchester United"))
         </td>
@@ -42,7 +42,7 @@ The tokenizer splits sentences or documents into its individual tokens. The spar
         </td>
  </tr>
 <tr>
-        <td> addInfixPattern </td> 
+        <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#5-infix-patterns"> addInfixPattern </a> </td> 
         <td> add <b>regex pattern</b>  to infix patterns that should match tokens within a single target. groups identify different sub-tokens. 
         </td>
  </tr>
