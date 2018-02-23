@@ -54,10 +54,15 @@ The tokenizer splits sentences or documents into its individual tokens. The spar
 
  <tr>
         <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#3-Infix-Patterns"> setSuffixPattern </a> </td> 
-        <td> <b> regex pattern</b> to match tokens that endwith a pattern. It must end with \\z to signify the end of the match and must contain groups (). Results in multiple tokens based on matched groups. <br/> Defaults to ([^\\s\\p{L}]?)([^\\s\\p{L}]*)\\z") matches non letters at the end of the token.
+        <td> <b> regex pattern</b> to match tokens that endwith a pattern. It must end with \\z to signify the end of the match and must contain groups(). Results in multiple tokens based on matched groups. <br/> Defaults to ([^\\s\\p{L}]?)([^\\s\\p{L}]*)\\z") matches non letters at the end of the token.
         </td>
  </tr>
 
+ <tr>
+        <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#3-Infix-Patterns"> getInfixPatterns</a> </td> 
+        <td> Get the Array of Infix patterns.
+        </td>
+ </tr>
 </table>   
 
 <br/>
@@ -69,7 +74,13 @@ import com.johnsnowlabs.nlp._
 import com.johnsnowlabs.nlp.annotators._
 import org.apache.spark.ml.Pipeline
 
-val df = spark.createDataFrame(Seq((1,"New York City"))).toDF("id","text")
+val df = spark.createDataFrame(Seq(
+                                   (1,"New York City"), // for composite tokens
+                                   (2,"PreToken"),  // for prefix pattern
+                                   (3,"TokenSuffix"), // for suffix pattern
+                                   (4,"weren't U.S.A foo-bar-foo I'LL") // for infix pattern
+                                   )
+                               ).toDF("id","text")
 
 val documentAssembler = new DocumentAssembler()
                             .setInputCol("text")
@@ -80,15 +91,16 @@ val doc = documentAssembler.transform(df)
 ```
 ## 1. Basic Tokenizer
 ```scala
+//Default targetPattern: "\\S+" i.e. match any non-space character
+
 val tokenizer = new Tokenizer()
                     .setInputCols("document")
                     .setOutputCol("tokens")
-
 val tokens = tokenizer.transform(doc)
 
 tokens.show()
-
-//expected output: "New","York", "City"
+//Input: "New York City"
+//expected output: ["New","York", "City"]
 ```
 
 
@@ -96,31 +108,74 @@ tokens.show()
 ```scala
 // chain with tokenizer  in 1) above
 tokenizer.setCompositeTokens(Array("New York City"))
-
 val tokens = tokenizer.transform(doc)
 
 tokens.show()
-
-//expected output: "New York City"
+//Input: "New York City"
+//expected output: ["New York City"]
 ```
 
-## 3. Suffix Patterns 
-Create sub-tokens from a target tokens by matching the end of token.
+## 3. Prefix Patterns
+Create a separate Token from a target token for each prefix group that is matched. remember to start pattern with `\\A` to signify start of string.
+```scala
+//Default prefixPattern: "\\A([^\\s\\p{L}\\d\\$\\.#]*)" e.g "(Token" -> ["(", "Token"]
+
+tokenizer.setPrefixPattern("\\A(Prefix)")
+val tokens = tokenizer.transform(doc)
+
+tokens.show()
+//Input: "PrefixToken"
+//expected output: ["Prefix", "Token"]
+```
+
+## 4. Suffix Patterns 
+Create a separate sub-Token from a target token for each suffix group that is matched. remember to end pattern with `\\z` to signify end of string.
 ```scala
 // chain with tokenizer in 1) above
+//Default Pattern: "([^\\s\\p{L}\\d]?)([^\\s\\p{L}\\d]*)\\z"  e.g. "Token)" -> "Token",")"
+//Returns a separate token for a target token that ends with the suffix pattern.
 
-tokenizer.setSuffixPattern("(y)\\z")
-
+tokenizer.setSuffixPattern("(Suffix)\\z")
 val tokens = tokenizer.transform(doc)
 
 tokens.show()
-
-//expected output: "New", "York", "Cit", "y"
+//Input: "TokenSuffix"
+//expected output: ["Token", "Suffix"]
 
 ```
-<!-- ## 3. Infix Patterns
-## 4. Prefix Patterns
--->
+
+
+## 5. Infix Patterns 
+Create (sub-)token by matching patterns within the target token. This pattern is used to keep/seperate exceptional tokens e.g "U.S.A" -> ["U.S.A"], "weren't" -> ["were","n't"] these are catered for in the default pattern.
+
+```scala
+// chain with tokenizer in 1) above
+/* Default infixPatterns: Array(
+    "([\\$#]?\\d+(?:[^\\s\\d]{1}\\d+)*)", // Money, Phone number and dates -> http://rubular.com/r/ihCCgJiX4e
+    "((?:\\p{L}+\\.)+)", // Abbreviations -> http://rubular.com/r/cRBtGuLlF6
+    "(\\p{L}+)(n't\\b)", // Weren't -> http://rubular.com/r/coeYJFt8eM
+    "(\\p{L}+)('{1}\\p{L}+)", // I'll -> http://rubular.com/r/N84PYwYjQp
+    "((?:\\p{L}+[^\\s\\p{L}]{1})+\\p{L}+)", // foo-bar -> http://rubular.com/r/wOvQcey9e3
+    "([\\p{L}\\w]+)" // basic word token
+  )  */
+
+tokenizer.addInfixfixPattern("(\\p{L}+)('{1}\\p{L}+)")
+val tokens = tokenizer.transform(doc)
+
+tokens.show()
+//Input: "I'LL"
+//expected output: ["I", "LL"]
+
+// get infix patterns
+tokenizer.getInfixPattern
+
+
+```
+
+
+
+
+
 
 Questions:
 What are we trying to achieve with additional Patterns,
