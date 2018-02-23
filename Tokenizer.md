@@ -36,7 +36,7 @@ The tokenizer splits sentences or documents into its individual tokens. The spar
         </td>
  </tr>
 <tr>
-        <td> setInfixPatterns </td> 
+        <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#5-infix-patterns"> setInfixPatterns </a> </td> 
         <td> <b>array of regex patterns</b> that match tokens within a single target. groups identify different sub-tokens. <br/> e.g "(\\p{L}+)(n't\\b)", // Weren't -> http://rubular.com/r/coeYJFt8eM <br/>
         see example below for defaults
         </td>
@@ -47,19 +47,19 @@ The tokenizer splits sentences or documents into its individual tokens. The spar
         </td>
  </tr>
  <tr>
-        <td> setPrefixPattern </td> 
+        <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#3-prefix-patterns"> setPrefixPattern </a></td> 
         <td> <b>regex pattern</b> to match tokens that startwith a pattern. It must begin with \\A the signify the start of the match and must contain groups (). Results in multiple tokens from groups matched <br/> Defaults to \\A([^\\s\\p{L}$\\.]*)") matches non-letters at the beginning of the token like '"', '('
         </td>
  </tr>
 
  <tr>
-        <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#3-Infix-Patterns"> setSuffixPattern </a> </td> 
+        <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#4-suffix-patterns"> setSuffixPattern</a> </td> 
         <td> <b> regex pattern</b> to match tokens that endwith a pattern. It must end with \\z to signify the end of the match and must contain groups(). Results in multiple tokens based on matched groups. <br/> Defaults to ([^\\s\\p{L}]?)([^\\s\\p{L}]*)\\z") matches non letters at the end of the token.
         </td>
  </tr>
 
  <tr>
-        <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#3-Infix-Patterns"> getInfixPatterns</a> </td> 
+        <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#5-Infix-Patterns"> getInfixPatterns</a> </td> 
         <td> Get the Array of Infix patterns.
         </td>
  </tr>
@@ -169,6 +169,10 @@ tokens.show()
 // get infix patterns
 tokenizer.getInfixPattern
 
+// overwrite default infix Patterns
+tokenizer.setInfixPatterns(Array("(\\p{L}+)('{1}\\p{L}+)"))
+tokenizer.getInfixPattern
+//Expected output: Array("(\\p{L}+)('{1}\\p{L}+)")
 
 ```
 
