@@ -35,6 +35,60 @@ Default: true </td>
 </table>
 
 
-## Examples
+# Examples
+The Normalizer requires Tokens
 
+```scala
+import com.johnsnowlabs.nlp._
+import com.johnsnowlabs.nlp.annotators._
+import org.apache.spark.ml.Pipeline
+
+val df = spark.createDataFrame(Seq((1,"token TOKEN Token token!!££12 token1234"))).toDF("id","text")
+
+val documentAssembler = new DocumentAssembler()
+                            .setInputCol("text")
+                            .setOutputCol("document")
+                            .setIdCol("id")
+
+val doc = documentAssembler.transform(df)
+
+
+val tokenizer = new Tokenizer()
+                    .setInputCols("document")
+                    .setOutputCol("tokens")
+
+val tokensDF = tokenizer.transform(doc)
+
+tokensDF.show()
+//Input: "token TOKEN Token token!!££12 token1234"
+//Expected Output: ["token", "TOKEN", "Token", "token!!££12", "token1234"]
+```
+
+## Default Normalizer  
+Default behaviour removes non-language characters including numbers.
+```scala
+val normalizer = new Normalizer()
+                      .setInputCols("tokens")
+                      .setOutputCol("cleanTokens")
+                      //.setPattern("[^\\pL+]")
+                      //.setLowercase(true)
+
+val cleanTokensDF = normalizer.transform(tokensDF)
+
+cleanTokensDF.show()
+//Input: ["token", "TOKEN", "Token", "token!!££12", "token1234"]
+//Expected output: ["token", "token", "token", "token", "token"]
+```
+
+## Normalizer with Pattern
+Assuming we want to keep numbers, we can change the default pattern.
+```scala
+normalizer.setPattern("[^\\w+]")
+
+val cleanTokensWithNumbersDF = normalizer.transform(tokensDF)
+
+cleanTokensWithNumbersDF.show()
+//Input: ["token", "TOKEN", "Token", "token!!££12", "token1234"]
+//Expected output: ["token", "token", "token", "token12", "token1234"]
+```
 
