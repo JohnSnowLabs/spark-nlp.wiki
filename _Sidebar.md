@@ -16,7 +16,7 @@
 - [Stemmer](https://github.com/easimadi/spark-nlp/wiki/Stemmer)  
 - [Lemmatizer](https://github.com/easimadi/spark-nlp/wiki/Lemmatizer)  
 - [Regex Matcher](https://github.com/easimadi/spark-nlp/wiki/Regex-Matcher)  
-- Entity Extractor  
+- [Entity Extractor](https://github.com/easimadi/spark-nlp/wiki/Entity-Extractor)  
 - Date Matcher  
 - Sentence Detector  
 - Part of Speech Tagger  
