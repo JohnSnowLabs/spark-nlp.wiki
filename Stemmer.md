@@ -13,7 +13,8 @@ import com.johnsnowlabs.nlp._
 import com.johnsnowlabs.nlp.annotators._
 import org.apache.spark.ml.Pipeline
 
-val df = spark.createDataFrame(Seq((1,"Help Helping Helped Helps Helper"))).toDF("id","text")
+val df = spark.createDataFrame(Seq((1,"Help Helping Helped Helps Helper")))
+              .toDF("id","text")
 
 val documentAssembler = new DocumentAssembler()
                             .setInputCol("text")
