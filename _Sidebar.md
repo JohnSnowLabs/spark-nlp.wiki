@@ -14,7 +14,7 @@
 - [Tokenizer](https://github.com/easimadi/spark-nlp/wiki/Tokenizer)  
 - [Normalizer](https://github.com/easimadi/spark-nlp/wiki/Normalizer)  
 - [Stemmer](https://github.com/easimadi/spark-nlp/wiki/Stemmer)  
-- Lemmatizer  
+- [Lemmatizer](https://github.com/easimadi/spark-nlp/wiki/Lemmatizer)  
 - Regex Matcher  
 - Entity Extractor  
 - Date Matcher  
