@@ -1,6 +1,6 @@
 **status: ongoing**
 
-This annotator generates Lemmas from tokens. The current implementation requires you to provide a lemma -> token dictionary. In future we hope to support true lemmatization which takes into account Parts Of Speech tag of the word and we will also hold a default dictionary which you can customize.
+This annotator generates Lemmas from tokens. The current implementation optionally requires you to provide a lemma -> token dictionary. In future we hope to support true lemmatization which takes into account Parts Of Speech tag and while you can still customize the lemma dictionary.
 
 sample of lemma -> token dictionary.  
 `lemma 'LemmakeySep (->)' Token1 'LemmaValSep (\t)' Token2` 
@@ -18,8 +18,9 @@ save and reference lemma dictionary when creating the Lemmatizer.
 
 
 
--- Table
+- Table
 
-#Examples
+# Examples
 
-##1. Basic Lemmatizer
+## 1. Basic Lemmatizer
+
