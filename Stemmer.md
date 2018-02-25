@@ -40,6 +40,7 @@ tokensDF.show()
 val stemmer = new Stemmer()
                   .setInputCols("tokens")
                   .setOutputCol("stems")
+                  //.setPattern("english")
 
 val stemsDF = stemmer.transform(tokensDF)
 
