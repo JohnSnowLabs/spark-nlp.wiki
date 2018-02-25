@@ -13,7 +13,7 @@
 - [Document Assembler](https://github.com/easimadi/spark-nlp/wiki/Document-Assembler)  
 - [Tokenizer](https://github.com/easimadi/spark-nlp/wiki/Tokenizer)  
 - [Normalizer](https://github.com/easimadi/spark-nlp/wiki/Normalizer)  
-- Stemmer  
+- [Stemmer](https://github.com/easimadi/spark-nlp/wiki/Stemmer)  
 - Lemmatizer  
 - Regex Matcher  
 - Entity Extractor  
