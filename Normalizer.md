@@ -64,7 +64,7 @@ tokensDF.show()
 //Expected Output: ["token", "TOKEN", "Token", "token!!££12", "token1234"]
 ```
 
-## Default Normalizer  
+## 1. Default Normalizer  
 Default behaviour removes non-language characters including numbers.
 ```scala
 val normalizer = new Normalizer()
@@ -80,7 +80,7 @@ cleanTokensDF.show()
 //Expected output: ["token", "token", "token", "token", "token"]
 ```
 
-## Normalizer with Pattern
+## 2. Normalizer with Pattern
 Assuming we want to keep numbers, we can change the default pattern.
 ```scala
 normalizer.setPattern("[^\\w+]")
