@@ -15,19 +15,19 @@ The Normalizer is used to clean up tokens by removing unwanted characters and ha
         <th colspan="2" align="center"> Parameter Setters</th>
  </tr>
  <tr>
-        <td> setInputCol </td> 
+        <td> <a href ="https://github.com/easimadi/spark-nlp/wiki/Normalizer#1-default-normalizer">setInputCol </a> </td> 
         <td> <b>Token annotation type</b> input column name (string) to be cleaned </td>
  </tr>
  <tr>
-        <td> setOutputCol </td> 
+        <td> <a href ="https://github.com/easimadi/spark-nlp/wiki/Normalizer#1-default-normalizer"> setOutputCol </a> </td> 
         <td> <b>Token annotation type</b> output column name (string) to hold the output annotation </td>
  </tr>
  <tr>
-        <td> setPattern </td> 
+        <td> <a href ="https://github.com/easimadi/spark-nlp/wiki/Normalizer/_edit#2-normalizer-with-pattern"> setPattern </a> </td> 
         <td> Optional <b>regex pattern</b> matches that would be removed. <br/> Default: '[^\pL+]' any non-language character will be removed including numbers. </td>
  </tr>
  <tr>
-        <td> setLowercase </td> 
+        <td> <a href ="https://github.com/easimadi/spark-nlp/wiki/Normalizer#1-default-normalizer"> setLowercase </a></td> 
         <td> Optional <b>Boolean</b> when set to `true` will return lowercase form of the input token.<br/>
 Default: true </td>
  </tr>
