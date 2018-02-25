@@ -15,7 +15,7 @@
 - [Normalizer](https://github.com/easimadi/spark-nlp/wiki/Normalizer)  
 - [Stemmer](https://github.com/easimadi/spark-nlp/wiki/Stemmer)  
 - [Lemmatizer](https://github.com/easimadi/spark-nlp/wiki/Lemmatizer)  
-- Regex Matcher  
+- [Regex Matcher](https://github.com/easimadi/spark-nlp/wiki/Regex-Matcher)  
 - Entity Extractor  
 - Date Matcher  
 - Sentence Detector  
