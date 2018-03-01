@@ -33,15 +33,15 @@ save and reference lemma dictionary when creating the Lemmatizer.
         <th colspan="2" align="center"> Parameter Setters</th>
  </tr>
  <tr>
-        <td> <a href ="https://github.com/easimadi/spark-nlp/wiki/Normalizer#1-default-normalizer">setInputCol </a> </td> 
+        <td> <a href ="https://github.com/easimadi/spark-nlp/wiki/Lemmatizer#1-basic-lemmatizer">setInputCol </a> </td> 
         <td> <b>Token annotation type</b> input column name (string) to be cleaned </td>
  </tr>
  <tr>
-        <td> <a href ="https://github.com/easimadi/spark-nlp/wiki/Normalizer#1-default-normalizer"> setOutputCol </a> </td> 
+        <td> <a href ="https://github.com/easimadi/spark-nlp/wiki/Lemmatizer#1-basic-lemmatizer"> setOutputCol </a> </td> 
         <td> <b>Token annotation type</b> output column name (string) to hold the output annotation </td>
  </tr>
  <tr>
-        <td> <a href ="https://github.com/easimadi/spark-nlp/wiki/Normalizer/_edit#2-normalizer-with-pattern"> setDictionary </a> </td> 
+        <td> <a href ="https://github.com/easimadi/spark-nlp/wiki/Lemmatizer#2-lemmatizer-set-dictionary"> setDictionary </a> </td> 
         <td> Optional <b>ExternalResource</b> that specifies the path to your lemma dictionary. <br/>This dictionary will overwrite the default </td>
  </tr>
  <tr>
@@ -114,6 +114,6 @@ val lemmas = lemmatizerModel.transform(tokensDF)
 lemmas.show()
 //Input: ["helper", "helping", "helps", "helped", "helpful"]
 //Expected Output: ["helper", "helping", "helps", "helped", "help"]
-// because the dictionary contains only help -> helpful
+//because the dictionary contains only help -> helpful
 
 ```
