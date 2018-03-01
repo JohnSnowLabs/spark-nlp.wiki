@@ -96,7 +96,8 @@ lemmaDF.show()
 ```
 
 ## 2. Lemmatizer Set Dictionary
-You can set a custom dictionary for your lemmatizer. NOTE that this dictionary overwrites the default dictionary. Assuming we wanted lemmatizer for above example so that "helpful" is lemmatized to "help"
+You can set a custom dictionary for your lemmatizer. NOTE that this dictionary overwrites the default dictionary. 
+Assuming we wanted lemmatizer to lemmatize "helpful" to "help"
 
 ```scala
 /*
