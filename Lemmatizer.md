@@ -100,7 +100,7 @@ You can set a custom dictionary for your lemmatizer. NOTE that this dictionary o
 
 ```scala
 /*
- ---lemmadict.txt
+ ---lemma_dict.txt
 help -> helpful
 */
 import com.johnsnowlabs.nlp.util.io.{ExternalResource, ResourceHelper, ReadAs}
