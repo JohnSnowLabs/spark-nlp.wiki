@@ -18,10 +18,11 @@ understudy	->	understudies	understudy	understudying
 ```
 save and reference lemma dictionary when creating the Lemmatizer.
 
-
+<br/>
 
 # Description
 
+  
 <table> 
 <tr>
         <td> <b>Requires</b> </td> 
@@ -52,6 +53,9 @@ save and reference lemma dictionary when creating the Lemmatizer.
  </tr>
 
 </table>
+
+
+<br/>
 
 # Examples
 
