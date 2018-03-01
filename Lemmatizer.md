@@ -2,7 +2,7 @@
 
 This annotator generates Lemmas from tokens. The current implementation optionally requires you to provide a lemma -> token dictionary. In future we hope to support true lemmatization which takes into account Parts Of Speech tag in addition to you being able to load your own the lemma dictionary.[Here](https://raw.githubusercontent.com/JohnSnowLabs/spark-nlp/master/src/main/resources/lemma-corpus/AntBNC_lemmas_ver_001.txt) is the default lemma dictionary
 
-Lemmatizer is an estimator meaning you need to `fit` before you can perform a transform on the resulting model.
+Lemmatizer is an estimator meaning you need to `fit` before you can perform a `transform` on the resulting model.
 
 
 
@@ -12,9 +12,6 @@ sample of lemma -> token dictionary.
 understand	->	understands	understand	understood	understanding
 under-stand	->	under-standing	under-stand
 understate	->	understated	understate	understates	understating
-understatement	->	understatement	understatements
-understeer	->	understeer	understeers
-understudy	->	understudies	understudy	understudying
 ```
 save and reference lemma dictionary when creating the Lemmatizer.
 
@@ -58,16 +55,14 @@ save and reference lemma dictionary when creating the Lemmatizer.
 <br/>
 
 # Examples
-
-## 1. Basic Lemmatizer
-
 The Lemmatizer requires tokens.
 ```scala
 import com.johnsnowlabs.nlp._
 import com.johnsnowlabs.nlp.annotators._
 import org.apache.spark.ml.Pipeline
 
-val df = spark.createDataFrame(Seq((1,"helper helping helps helped helpful"))).toDF("id","text")
+val df = spark.createDataFrame(Seq((1,"helper helping helps helped helpful")))
+              .toDF("id","text")
 
 val documentAssembler = new DocumentAssembler()
                             .setInputCol("text")
@@ -81,5 +76,44 @@ val tokenizer = new Tokenizer()
                     .setOutputCol("tokens")
 
 val tokensDF = tokenizer.transform(doc)
+//Input: "helper helping helps helped helpful"
+//Expected Output: ["helper", "helping", "helps", "helped", "helpful"]
 ```
 
+## 1. Basic Lemmatizer
+
+```scala
+val lemmatizer = new Lemmatizer()
+                  .setInputCols("tokens")
+                  .setOutputCol("lemmas")
+
+val lemmatizerModel = lemmatizer.fit(tokensDF)
+val lemmaDF = lemmatizerModel.tranform(tokensDF)
+lemmaDF.show()
+
+//Input: ["helper", "helping", "helps", "helped", "helpful"]
+//Expected Output: ["helper", "help", "help", "help", "helpful"]
+```
+
+## 2. Lemmatizer Set Dictionary
+You can set a custom dictionary for your lemmatizer. NOTE that this dictionary overwrites the default dictionary. Assuming we wanted lemmatizer for above example so that "helpful" is lemmatized to "help"
+
+```
+/*
+ ---lemmadict.txt
+help -> helpful
+*/
+import com.johnsnowlabs.nlp.util.io.{ExternalResource, ResourceHelper, ReadAs}
+
+//using lemmatizer from example 1.
+lemmatizer.setDictionary(ExternalResource("/mnt/dataset/sparknlp/lemma_dict.txt", ReadAs.LINE_BY_LINE, options = Map("keyDelimiter" -> "->", "valueDelimiter" -> "\t")))
+
+val lemmatizerModel = lemmatizer.fit(tokensDF)
+val lemmas = lemmatizerModel.transform(tokensDF)
+
+lemmas.show()
+//Input: ["helper", "helping", "helps", "helped", "helpful"]
+//Expected Output: ["helper", "helping", "helps", "helped", "help"]
+// because the dictionary contains only help -> helpful
+
+```
