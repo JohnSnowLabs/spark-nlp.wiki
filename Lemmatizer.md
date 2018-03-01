@@ -42,7 +42,7 @@ save and reference lemma dictionary when creating the Lemmatizer.
  </tr>
  <tr>
         <td> <a href ="https://github.com/easimadi/spark-nlp/wiki/Normalizer/_edit#2-normalizer-with-pattern"> setDictionary </a> </td> 
-        <td> Optional <b>ExternalResource</b> that specifies the path to your lemma dictionary  </td>
+        <td> Optional <b>ExternalResource</b> that specifies the path to your lemma dictionary. <br/>This dictionary will overwrite the default </td>
  </tr>
  <tr>
         <td> Note </td> 
