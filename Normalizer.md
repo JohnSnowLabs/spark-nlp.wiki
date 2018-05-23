@@ -1,39 +1,44 @@
 <font color="red"> Status: Ongoing </font>
 
 The Normalizer is used to clean up tokens by removing unwanted characters and has the option to convert all tokens to lower case.
+- [Requires](https://github.com/easimadi/spark-nlp/wiki/Normalizer#1-default-normalizer)
+- [Output](https://github.com/easimadi/spark-nlp/wiki/Normalizer#outputs)
+- [Parameters](https://github.com/easimadi/spark-nlp/wiki/Normalizer#paramet-setters)  
+[`setInputCol`](https://github.com/easimadi/spark-nlp/wiki/Normalizer#setinputcol) [`setOuputCol`](https://github.com/easimadi/spark-nlp/wiki/Normalizer#setinputcol) [`setPattern`](https://github.com/easimadi/spark-nlp/wiki/Normalizer#setpattern) [`setLowersase`](https://github.com/easimadi/spark-nlp/wiki/Normalizer#setlowercase)
+- [Examples](https://github.com/easimadi/spark-nlp/wiki/Normalizer#examples)
 
-<table> 
-<tr>
-        <td> <b>Requires</b> </td> 
-        <td> Token annotation type </td>
-</tr>
-<tr>
-        <td> <b>Outputs</b> </td> 
-        <td> Token annotation type </td>
-</tr>
- <tr>
-        <th colspan="2" align="center"> Parameter Setters</th>
- </tr>
- <tr>
-        <td> <a href ="https://github.com/easimadi/spark-nlp/wiki/Normalizer#1-default-normalizer">setInputCol </a> </td> 
-        <td> <b>Token annotation type</b> input column name (string) to be cleaned </td>
- </tr>
- <tr>
-        <td> <a href ="https://github.com/easimadi/spark-nlp/wiki/Normalizer#1-default-normalizer"> setOutputCol </a> </td> 
-        <td> <b>Token annotation type</b> output column name (string) to hold the output annotation </td>
- </tr>
- <tr>
-        <td> <a href ="https://github.com/easimadi/spark-nlp/wiki/Normalizer/_edit#2-normalizer-with-pattern"> setPattern </a> </td> 
-        <td> Optional <b>regex pattern</b> matches that would be removed. <br/> Default: '[^\pL+]' any non-language character will be removed including numbers. </td>
- </tr>
- <tr>
-        <td> <a href ="https://github.com/easimadi/spark-nlp/wiki/Normalizer#1-default-normalizer"> setLowercase </a></td> 
-        <td> Optional <b>Boolean</b> when set to `true` will return lowercase form of the input token.<br/>
-Default: true </td>
- </tr>
+<br/>
 
-</table>
+Requires  
+---	
+`token` annotation type
 
+Outputs
+---	
+`token` annotation type
+
+<br/>
+
+# Parameter Setters
+[setInputCol](https://github.com/easimadi/spark-nlp/wiki/Normalizer#1-default-normalizer)
+---	
+set `token` annotation type input column name(string) to be cleaned.
+
+[setOutputCol](https://github.com/easimadi/spark-nlp/wiki/Normalizer#1-default-normalizer)
+---	
+`token` annotation type output column name(string) to hold the output annotation.  
+
+[setPattern](https://github.com/easimadi/spark-nlp/wiki/Normalizer#1-default-normalizer)
+---	
+Optional regex pattern matches that would be removed.   
+Default: `'[^\pL+]'` any non-language character will be removed including numbers.
+
+[setLowercase](https://github.com/easimadi/spark-nlp/wiki/Normalizer#1-default-normalizer)	
+---
+Optional Boolean when set to `true` will return lowercase form of the input token.  
+Default: `true`
+
+<br/>
 
 # Examples
 The Normalizer requires Tokens
