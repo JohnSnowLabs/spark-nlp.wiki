@@ -3,7 +3,14 @@ _**status: ongoing**_
 The tokenizer splits sentences or documents into its individual tokens. The spark-nlp Tokenizer includes additional capability to exclude phrases or chunks that should not be tokenized among other features discussed below.
 - [Requires](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#requires)
 - [Output](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#outputs)
-- [Parameters](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#parameter-setters-&-getters)
+- [Parameters](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#parameter-setters-&-getters)  
+&nbsp;&nbsp; - setInputCol  
+&nbsp;&nbsp; - setOutputCol  
+&nbsp;&nbsp; - setTargetPattern
+&nbsp;&nbsp; - setInfixPattern
+&nbsp;&nbsp; - setPrefixPattern
+&nbsp;&nbsp; - setSuffixPattern
+&nbsp;&nbsp; - getSuffixPattern
 - [Examples](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#examples)
 
 Requires
