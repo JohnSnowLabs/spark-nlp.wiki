@@ -1,69 +1,67 @@
 _**status: ongoing**_
 
 The tokenizer splits sentences or documents into its individual tokens. The spark-nlp Tokenizer includes additional capability to exclude phrases or chunks that should not be tokenized among other features discussed below.
+- Requires
+- Output
+- Parameters
+- Examples
+
+**Requires**
+***
+Document type annotation
+
+**Outputs**
+***
+Token type annotation
+
+### Parameter Setters & Getters
+[setInputCol](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#1-basic-tokenizer)
+---
+set the `document` type input column to be annotated  
+
+[setOutputCol](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#1-basic-tokenizer)
+---
+set the `token` Annotation type output column to hold the output annotation   
+
+setTargetPattern
+---	
+set Regex pattern that defines the patterns to grab from text as tokens. Defaults `\\S+` - meaning anything not NOT Space.    
+_this is counter intuitive to Spark's regexTokenizer where you essentially specify the token splitter pattern and not the token pattern_  
+
+setCompositeTokens
+---	
+set an array of strings that shouldn't be split during tokenization. _NB: conflicts with `\\w+` `targetPattern`_ 
+```scala 
+setCompositeTokens(Array("New York City", "Manchester United"))
+```  
+
+setInfixPatterns (advanced)
+---
+set Infix patterns 	
+array of regex patterns that match tokens within a single target. groups identify different sub-tokens.
+_essentially specifies tokens that should be considered as single unit_ 
+e.g `"(\\p{L}+)(n't\\b)", // Weren't -> http://rubular.com/r/coeYJFt8eM`
+see example below for defaults
+
+addInfixPattern (advanced)
+---
+add regex pattern to infix patterns that should match tokens within a single target. groups identify different sub-tokens.
+
+setPrefixPattern (advanced)
+---  
+set regex pattern to match at the start of the token. It must begin with `\\A` that signifies the start of the match and must contain groups(). Results in multiple tokens from groups matched 
+Defaults to `\\A([^\\s\\p{L}$\\.]*)")` matches non-letters at the beginning of the token like `'"', '('`
+
+setSuffixPattern (advanced)
+---  	
+set regex pattern to match at the end of the token. It must end with `\\z` to signify the end of the match and must contain groups(). Results in multiple tokens based on matched groups. 
+Defaults to `([^\\s\\p{L}]?)([^\\s\\p{L}]*)\\z")` matches non letters at the end of the token.
+
+getInfixPatterns	
+---
+Get the Array of Infix patterns.
 
 
-
-
-<table> 
-<tr>
-        <td> <b>Requires</b> </td> 
-        <td> Document type annotation </td>
-</tr>
-<tr>
-        <td> <b>Outputs</b> </td> 
-        <td> Token type annotation </td>
-</tr>
- <tr>
-        <th colspan="2" align="center"> Parameter Setters</th>
- </tr>
- <tr>
-        <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#1-basic-tokenizer">setInputCol </td> 
-        <td> <b>Document type</b> input column to be annotated </td>
- </tr>
- <tr>
-        <td> <a href="https://github.com/easimadi/spark-nlp/wiki/Tokenizer#1-basic-tokenizer">setOutputCol</a> </td> 
-        <td> <b>Token Annotation type</b> output column to hold the output annotation </td>
- </tr>
- <tr>
-        <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#1-basic-tokenizer">setTargetPattern</a> </td> 
-        <td> <b>Regex pattern</b> that defines the patterns to grab from text as tokens. Defaults \\S+ - meaning anything not NOT Space. _this is counter intuitive to Spark's regexTokenizer where you essentially specify the token splitter pattern and not the token pattern_</td>
- </tr>
- <tr>
-        <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#2-composite-tokens">setCompositeTokens</a> </td> 
-        <td> <b>array of strings</b> that shouldn't be split during tokenization. _conflicts with \\w+ targetPattern_ <br/>
-         setCompositeTokens(Array("New York City", "Manchester United"))
-        </td>
- </tr>
-<tr>
-        <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#5-infix-patterns"> setInfixPatterns </a> </td> 
-        <td> <b>array of regex patterns</b> that match tokens within a single target. groups identify different sub-tokens. <br/> e.g "(\\p{L}+)(n't\\b)", // Weren't -> http://rubular.com/r/coeYJFt8eM <br/>
-        see example below for defaults
-        </td>
- </tr>
-<tr>
-        <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#5-infix-patterns"> addInfixPattern </a> </td> 
-        <td> add <b>regex pattern</b>  to infix patterns that should match tokens within a single target. groups identify different sub-tokens. 
-        </td>
- </tr>
- <tr>
-        <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#3-prefix-patterns"> setPrefixPattern </a></td> 
-        <td> <b>regex pattern</b> to match tokens that startwith a pattern. It must begin with \\A the signify the start of the match and must contain groups (). Results in multiple tokens from groups matched <br/> Defaults to \\A([^\\s\\p{L}$\\.]*)") matches non-letters at the beginning of the token like '"', '('
-        </td>
- </tr>
-
- <tr>
-        <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#4-suffix-patterns"> setSuffixPattern</a> </td> 
-        <td> <b> regex pattern</b> to match tokens that endwith a pattern. It must end with \\z to signify the end of the match and must contain groups(). Results in multiple tokens based on matched groups. <br/> Defaults to ([^\\s\\p{L}]?)([^\\s\\p{L}]*)\\z") matches non letters at the end of the token.
-        </td>
- </tr>
-
- <tr>
-        <td> <a href = "https://github.com/easimadi/spark-nlp/wiki/Tokenizer#5-infix-patterns"> getInfixPatterns</a> </td> 
-        <td> Get the Array of Infix patterns.
-        </td>
- </tr>
-</table>   
 
 <br/>
 
