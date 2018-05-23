@@ -1,6 +1,6 @@
 ### [Home](https://github.com/easimadi/spark-nlp/wiki)
 ### Help
-- [Slack](mailto:nlp@johnsnowlabs.com)
+- [Slack](mailto:nlp@johnsnowlabs.com?subject=SparkNLP%20Slack%20access)
 ### [Overview](https://github.com/easimadi/spark-nlp/wiki/Overview)
 ### Concepts
 - [Transformers](https://github.com/easimadi/spark-nlp/wiki/Transformers)   
