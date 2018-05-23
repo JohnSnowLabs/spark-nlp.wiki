@@ -4,8 +4,7 @@ The tokenizer splits sentences or documents into its individual tokens. The spar
 - [Requires](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#requires)
 - [Output](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#outputs)
 - [Parameters](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#parameter-setters-&-getters)  
-`setInputCol` `setOutputCol` `setTargetPattern` `setInfixPattern`  
-`setPrefixPattern` `setSuffixPattern` `getSuffixPattern`    
+[`setInputCol`](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#setinputcol) [`setOutputCol`](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#setoutputcol) [`setTargetPattern`](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#settargetpattern) [`setInfixPattern`](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#setinfixpattern) [`setPrefixPattern`](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#setprefixpattern) [`setSuffixPattern`](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#setsuffixpattern) [`getSuffixPattern`](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#getsuffixpattern)    
 - [Examples](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#examples)
 
 Requires
