@@ -175,16 +175,3 @@ tokenizer.getInfixPattern
 //Expected output: Array("(\\p{L}+)('{1}\\p{L}+)")
 
 ```
-
-
-
-
-
-
-Questions:
-What are we trying to achieve with additional Patterns,
-- infixPattern: specify additional words that shouldn't be tokenized e.g. "weren't" ??. 
- correction: match patterns within a single target token.
-- prefixPattern: specify tokens based on what they startWith.
-- suffixPattern: specify tokens based on what they endWith.
-- addInfixPattern & setInfixPatterns
