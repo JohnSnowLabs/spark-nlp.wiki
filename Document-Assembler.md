@@ -1,37 +1,43 @@
 The Document Assembler can be considered the entry point of annotations. It takes a textual column and transforms it into a `document` type annotation which can be consumed by other annotators downstream.
-<br/>
-<br/>
-<table> 
-<tr>
-        <td> <b>Requires</b> </td> 
-        <td> String type </td>
-</tr>
-<tr>
-        <td> <b>Outputs</b> </td> 
-        <td> Document type annotation </td>
-</tr>
- <tr>
-        <th colspan="2" align="center"> Parameter Setters</th>
- </tr>
- <tr>
-        <td> setInputCol </td> 
-        <td> <b>String type</b> input column to be annotated </td>
- </tr>
- <tr>
-        <td> setOutputCol </td> 
-        <td> <b>Document Annotation type</b> output column to hold the output annotation </td>
- </tr>
- <tr>
-        <td> setIdCol </td> 
-        <td> Optional <b>String type</b> column of id information which becomes part of the metadata in the resulting dataframe </td>
- </tr>
- <tr>
-        <td> setMetadataCol </td> 
-        <td> Optional <b>Map type</b> column containing metadata </td>
- </tr>
+- [Requires](https://github.com/easimadi/spark-nlp/wiki/Document-Assembler#requires)
+- [Outputs](https://github.com/easimadi/spark-nlp/wiki/Document-Assembler#outputs)
+- [Parameter Setters](https://github.com/easimadi/spark-nlp/wiki/Document-Assembler#parameter-setters)  
+[`setInputCol`](https://github.com/easimadi/spark-nlp/wiki/Document-Assembler#setinputcol) [`setOutputCol`](https://github.com/easimadi/spark-nlp/wiki/Document-Assembler#setoutputcol) [`setIdCol`](https://github.com/easimadi/spark-nlp/wiki/Document-Assembler#setidcol) [`setMetadataCol`](https://github.com/easimadi/spark-nlp/wiki/Document-Assembler#setmetadatacol)
+- [Examples](https://github.com/easimadi/spark-nlp/wiki/Document-Assembler#examples)
 
-</table>   
+
 <br/>
+
+Requires
+---	
+`String` type
+
+Outputs
+---
+`document` type annotation
+<br/>
+
+# Parameter Setters
+
+[setInputCol](https://github.com/easimadi/spark-nlp/wiki/Document-Assembler#examples)
+---	
+`String` type input column to be annotated
+
+[setOutputCol](https://github.com/easimadi/spark-nlp/wiki/Document-Assembler#examples)
+---	
+`document` Annotation type output column to hold the output annotation
+
+[setIdCol](https://github.com/easimadi/spark-nlp/wiki/Document-Assembler#examples)
+---	
+Optional `String` type column of id information which becomes part of the metadata in the resulting dataframe
+
+[setMetadataCol](https://github.com/easimadi/spark-nlp/wiki/Document-Assembler#examples)
+---	
+Optional `Map` type column containing metadata
+
+<br/>
+
+# Examples
 
 ### DocumentAssembler Scala Example
 ```scala
