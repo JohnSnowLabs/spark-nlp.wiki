@@ -5,7 +5,9 @@ The tokenizer splits sentences or documents into its individual tokens. The spar
 - [Output](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#outputs)
 - [Parameters](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#parameter-setters-&-getters)  
 [`setInputCol`](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#setinputcol) [`setOutputCol`](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#setoutputcol) [`setTargetPattern`](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#settargetpattern) [`setInfixPattern`](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#setinfixpattern) [`setPrefixPattern`](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#setprefixpattern) [`setSuffixPattern`](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#setsuffixpattern) [`getSuffixPattern`](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#getsuffixpattern)    
-- [Examples](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#examples)
+- [Examples](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#examples)  
+
+<br/>  
 
 Requires
 ---
@@ -16,10 +18,8 @@ Outputs
 `token` type annotation
   
 <br/>
-<br/>
 
-**Parameter Setters & Getters**
-***
+# Parameter Setters & Getters
 [setInputCol](https://github.com/easimadi/spark-nlp/wiki/Tokenizer#1-basic-tokenizer)
 ---
 set the `document` type input column to be annotated  
